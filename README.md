@@ -29,3 +29,11 @@ Additional Features:
 
 12\. Complaint Resolution
 
+
+
+New Feature:
+
+\- Students can select complaint categories such as
+
+&#x20; Academics, Administration and Infrastructure.
+
