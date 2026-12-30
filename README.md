@@ -37,3 +37,11 @@ New Feature:
 
 &#x20; Academics, Administration and Infrastructure.
 
+
+
+Additional Complaint Management Feature:
+
+\- Students can view their complaint submission date.
+
+\- Students can track complaint resolution progress.
+
